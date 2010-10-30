@@ -1,0 +1,7 @@
+cmsplugin-filer
+==========
+
+There are currently two active release branches:
+
+ * 0.8.* the current release that uses easy-thumbnails. compatible with django-filer 0.8.*
+ * 0.7.* the legacy release that still uses sorl.thumbnail. lives in the [[0.7.x support branch|http://github.com/stefanfoulis/cmsplugin-filer/tree/support/0.7.x]] compatible with django-filer 0.7.*
